@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silent Love</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #e6f7ff);
+      color: #444;
+      overflow-x: hidden;
+    }
+
+    section {
+      padding: 100px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: absolute;
+      font-size: 1.5rem;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.6;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 0; }
+      50% { opacity: 0.7; }
+      100% { transform: translateY(-100vh); opacity: 0; }
+    }
+
+    /* Hand line animation */
+    .line {
+      width: 0;
+      height: 3px;
+      background: #ff8fb1;
+      margin: 20px auto;
+      animation: expand 2s ease forwards;
+    }
+
+    @keyframes expand {
+      to { width: 200px; }
+    }
+
+    .btn {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background: #ff8fb1;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.08);
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating hearts -->
+  <div class="heart" style="left:10%; animation-delay:0s">❤</div>
+  <div class="heart" style="left:30%; animation-delay:2s">❤</div>
+  <div class="heart" style="left:60%; animation-delay:4s">❤</div>
+  <div class="heart" style="left:80%; animation-delay:1s">❤</div>
+
+  <section class="hero">
+    <h1>Silent Love</h1>
+    <div class="line"></div>
+    <p>They say it isn’t love. But they’ve never let go.</p>
+    <button class="btn">Read Story</button>
+  </section>
+
+  <section>
+    <h2>The Bond</h2>
+    <p>
+      Since childhood, they walked side by side — hands intertwined like it was the most natural thing in the world.
+      Not out of romance. Not out of need.
+      Just… because.
+    </p>
+  </section>
+
+  <section>
+    <h2>The Denial</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>"We’re Not a Couple"</h3>
+        <p>They say it casually, like it’s obvious.</p>
+      </div>
+      <div class="card">
+        <h3>"It’s Just Habit"</h3>
+        <p>Holding hands means nothing… right?</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The Truth</h2>
+    <p>
+      Maybe love doesn’t always need a confession.
+      Maybe sometimes… it’s already there, quietly existing between two people.
+    </p>
+  </section>
+
+  <section>
+    <h2>Will They Realize?</h2>
+    <p>Or will they keep holding hands… without ever understanding why?</p>
+    <button class="btn">Chapter 1</button>
+  </section>
+
+  <footer>
+    © 2026 Silent Love
+  </footer>
+
+</body>
+</html>
